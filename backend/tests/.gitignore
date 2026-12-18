@@ -1,0 +1,4 @@
+# Pytest and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/

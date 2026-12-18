@@ -1,0 +1,2 @@
+# Test dependencies (delegates to backend root requirements)
+-r ../requirements.txt

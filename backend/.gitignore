@@ -1,0 +1,44 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Testing, profiling, and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# IDE and Editor configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary and build artifacts
+build/
+dist/
+*.egg-info/
